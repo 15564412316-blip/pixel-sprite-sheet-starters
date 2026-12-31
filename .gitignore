@@ -1,0 +1,8 @@
+.DS_Store
+.godot/
+node_modules/
+*.import
+__pycache__/
+*.py[cod]
+godot4/assets/hero_32x32.png
+phaser3/assets/hero_32x32.png

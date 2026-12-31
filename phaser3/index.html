@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phaser 3 Pixel Sprite Sheet Starter (32x32 Grid)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: #141824;
+      color: #e6edf7;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      padding: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    #game-mount canvas {
+      display: block;
+      border: 2px solid #2e3952;
+      border-radius: 6px;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+    .controls {
+      font-size: 13px;
+      color: #9fb0cc;
+      text-align: center;
+      max-width: 540px;
+      line-height: 1.5;
+    }
+    code {
+      background: #20283b;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <h1>Phaser 3 Pixel Sprite Sheet Starter (32×32 Uniform Grid)</h1>
+  <div id="game-mount"></div>
+  <p class="controls">
+    Move: <code>Arrow Keys</code> or <code>A / D</code> · Attack: <code>Space</code> ·
+    Preview state: <code>1</code> Idle / <code>2</code> Walk / <code>3</code> Attack<br />
+    Serve locally with <code>python3 -m http.server 8080</code> so Phaser can fetch <code>assets/hero_32x32.png</code>.
+  </p>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
