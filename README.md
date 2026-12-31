@@ -39,7 +39,7 @@ pixel-sprite-sheet-starters/
 | **Horizontal Flip** | `sprite.flip_h = input_dir.x < 0.0` | `this.player.setFlipX(true)` |
 | **Run Locally** | Attach [`player_sprite.gd`](godot4/player_sprite.gd) to `CharacterBody2D` with child `AnimatedSprite2D` | `cd phaser3 && python3 -m http.server 8080` |
 
-See [`godot4/README.md`](godot4/README.md), [`phaser3/README.md`](phaser3/README.md), and [`docs/sprite-sheet-grid-reference.md`](docs/sprite-sheet-grid-reference.md) for complete setup details.
+See [`godot4/README.md`](godot4/README.md), [`phaser3/README.md`](phaser3/README.md), and [`docs/sprite-sheet-grid-reference.md`](docs/sprite-sheet-grid-reference.md) for complete setup details, or watch the 2-minute live walkthrough: [Free Pixel Art Sprite Sheet Generator & Slicer for Godot 4 and Phaser 3 (YouTube)](https://youtu.be/e8EATbLHNIw).
 
 ---
 
